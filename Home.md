@@ -16,6 +16,9 @@ If the arguments are both greater than zero, then the algorithm can be written i
 ## Least Common Multiple
 * lcm.cpp
 
+## Largest number
+Example of lexicographic sorting of integers in C++
+
 
     lcm(a, b) = |a*b| / gcd(a,b)
 
