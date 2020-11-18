@@ -37,6 +37,7 @@ Example of lexicographic sorting of integers in C++
 ### Karatsuba approach
 
 A(x) = a_1 x + a_0
+
 B(x) = b_1 x + b_0
 
 A(x)B(x) = a1b1*x2 + ((a1+a0)(b1+b0) − a1b1 − a0b0)x + a0b0
